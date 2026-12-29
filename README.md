@@ -3,7 +3,7 @@
   <h1>ACTools</h1>
   <p><strong>Orçamentos e montagem de imagens para gráficas rápidas e papelarias.</strong></p>
   <p>
-    <a href="https://github.com/alexandregreff/ACTools/releases/latest"><img src="https://img.shields.io/github/v/release/alexandregreff/ACTools?label=vers%C3%A3o&color=ff3fb0" alt="Versão"></a>
+    <a href="https://github.com/alexandregreff/ACTools/releases/latest"><img src="https://img.shields.io/github/v/release/alexandregreff/ACTools?display_name=tag&label=vers%C3%A3o&color=ff3fb0" alt="Versão"></a>
     <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-29b6f0" alt="Windows 10 e 11">
     <img src="https://img.shields.io/badge/Python-3.14-ffe11a" alt="Python 3.14">
   </p>
